@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="purchase_order_kpis_tree_inherit" model="ir.ui.view">
+        <field name="name">purchase.order.rfq.tree.sale.primary.team</field>
+        <field name="model">purchase.order</field>
+        <field
+            name="inherit_id"
+            ref="sale_stock_primary_link_purchase.purchase_order_kpis_tree_inherit"
+        />
+        <field name="arch" type="xml">
+            <field name="sale_primary_id" position="after">
+                <field name="sale_primary_team_id" optional="show"/>
+            </field>
+        </field>
+    </record>
+    <record id="purchase_order_view_tree_inherit" model="ir.ui.view">
+        <field name="name">purchase.order.tree.sale.primary.team</field>
+        <field name="model">purchase.order</field>
+        <field
+            name="inherit_id"
+            ref="sale_stock_primary_link_purchase.purchase_order_view_tree_inherit"
+        />
+        <field name="arch" type="xml">
+            <field name="sale_primary_id" position="after">
+                <field name="sale_primary_team_id" optional="show"/>
+            </field>
+        </field>
+    </record>
+    <record id="purchase_order_form_inherit" model="ir.ui.view">
+        <field name="name">purchase.order.form.sale.primary.team</field>
+        <field name="model">purchase.order</field>
+        <field
+            name="inherit_id"
+            ref="sale_stock_primary_link_purchase.purchase_order_form_inherit"
+        />
+        <field name="arch" type="xml">
+            <field name="sale_primary_id" position="after">
+                <field name="sale_primary_team_id"/>
+            </field>
+        </field>
+    </record>
+</odoo>
