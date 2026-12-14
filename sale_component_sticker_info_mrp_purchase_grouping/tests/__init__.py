@@ -1,0 +1,1 @@
+from . import test_export_purchase_sticker_info_grouping
